@@ -20,8 +20,6 @@ sh play-fragoo.sh
 
 You can also download the whole game from [Releases](https://github.com/siverson914/fragoo-releases/releases/latest), unpack it, and start `frag.exe` or `frag.x86_64`.
 
-**The test version:** `play-fragoo beta` on Windows, `sh play-fragoo.sh beta` on Linux. Newer, and less tried.
-
 ## Good to know
 
 - It needs a graphics card with Vulkan (or DirectX 12 on Windows), and a processor from about 2013 or later (AVX2).
