@@ -13,7 +13,7 @@ Windows may say "Windows protected your PC", because the game is not signed yet:
 
 To remove it: Settings, Apps, Fragoo, Uninstall. It asks whether to keep your settings and guest sign-in.
 
-Or without installing: [fragoo-windows.zip](https://github.com/siverson914/fragoo-releases/releases/latest/download/fragoo-windows.zip) (no updates), or [play-fragoo.cmd](https://github.com/siverson914/fragoo-releases/releases/latest/download/play-fragoo.cmd) in a folder of its own (updates).
+Or without installing: [fragoo-windows.zip](https://github.com/siverson914/fragoo-releases/releases/latest/download/fragoo-windows.zip) (no updates).
 
 **Linux** (64-bit, glibc 2.28 or newer: Ubuntu 20.04 and later, Debian 10 and later, RHEL and Rocky 8 and later, Fedora, Arch, SteamOS; not musl ones such as Alpine)
 
