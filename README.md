@@ -28,7 +28,7 @@ mkdir fragoo && tar -xzf fragoo-linux.tar.gz -C fragoo && cd fragoo && ./install
 
 It puts the game in `~/.local/share/fragoo`, the launcher in `~/.local/bin/fragoo`, and Fragoo in your app launcher with its icon. If your Linux is too old for the game, install.sh says so. To remove it: `fragoo --uninstall` (it asks whether to keep your settings).
 
-Or without installing: start `frag.x86_64` in the unpacked folder (no updates), or [play-fragoo.sh](https://github.com/siverson914/fragoo-releases/releases/latest/download/play-fragoo.sh) in a folder of its own (`sh play-fragoo.sh`, updates).
+Or without installing: start `frag.x86_64` in the unpacked folder (no updates).
 
 **Mac** (Apple silicon: M1 and later, macOS 26 or newer; not Intel Macs)
 
